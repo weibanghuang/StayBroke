@@ -22,6 +22,9 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
+    "experiments": {
+      "baseUrl": "/StayBroke"
+    },
     "plugins": [
       "@react-native-community/datetimepicker",
       "expo-sharing"
