@@ -44,8 +44,11 @@ const CATEGORIES = [
 const webDateInputStyle: CSSProperties = {
   boxSizing: 'border-box',
   width: 'calc(100% - 20px)',
+  display: 'block',
   height: 44,
   marginBottom: 8,
+  marginLeft: 'auto',
+  marginRight: 'auto',
   padding: '0 8px',
   color: '#111',
   backgroundColor: '#fff',
